@@ -158,10 +158,16 @@ export default function Home() {
                 </p>
 
                 <Button
-                  onClick={() => navigate("/auth")}
+                  asChild
                   className="bg-transparent border border-[#c778dd] text-white hover:bg-[#c778dd]/10 px-4 py-2"
                 >
-                  Contact me!!
+                  <a
+                    href="https://linkedin.com/harsh0204"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Contact me!!
+                  </a>
                 </Button>
               </motion.div>
 
